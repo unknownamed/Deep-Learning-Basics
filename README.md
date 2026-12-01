@@ -1,8 +1,6 @@
 <a id="project-overview-added"></a>
 
-[프로젝트 안내](#project-overview-added) · [기존 README 전체 내용](#original-readme-preserved)
-
-# Machine Learning Notes & Pest Classification Study
+# 머신러닝 학습 노트와 해충 이미지 분류
 
 **머신러닝 기초 학습 기록과 해충 이미지 분류 주제의 PBL 자료를 정리한 저장소입니다.**
 
