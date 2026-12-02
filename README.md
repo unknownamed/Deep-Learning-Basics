@@ -8,6 +8,12 @@
 
 [기초 학습 노트](LEARNING-NOTES.md) · [프로젝트 노트북](Project/해충_학습모델.ipynb) · [포스터 PDF](Project/해충_학습모델_포스터.pdf)
 
+## 노트북을 실행하면 보이는 것
+
+<a href="docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="예시 데이터로 그린 해충별 이미지 수, 단계별 지표, 혼동 행렬"></a>
+
+[노트북 실행 영상 · MP4](docs/demo/walkthrough.mp4) · 저장된 코드 셀을 실행해 나온 그래프 세 장입니다. 수치는 코드에 입력된 예시 값입니다.
+
 ## 자료 미리보기
 
 <a href="Project/해충_학습모델_포스터.pdf"><img src="images/pest-classification-poster.png" alt="해충 분류 PBL 포스터 미리보기" width="440"></a>
