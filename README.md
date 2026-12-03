@@ -4,15 +4,17 @@
 
 지도·비지도 학습, K-means, GMM, PCA, t-SNE를 공부하고, CNN → MobileNetV2 특징 추출 → 미세 조정의 비교 과정을 노트북과 포스터로 구성했습니다.
 
+## 노트북 시연
+
+아래 세 그림은 코드에 입력된 **예시 값**을 사용합니다. 해충별 이미지 수, 학습 단계별 정확도, 실제 분류와 예측 분류가 일치하는 비율을 차례로 읽을 수 있습니다.
+
+<img src="docs/demo/walkthrough.gif" width="700" alt="예시 값으로 그린 해충별 이미지 수, 단계별 정확도, 행별 합계가 100%인 혼동 행렬">
+
+[분류 비율 정지 그림](docs/demo/confusion-example.png) · [노트북 실행 영상](docs/demo/walkthrough.mp4)
+
 `Python` · `Jupyter Notebook` · `NumPy / pandas` · `Matplotlib / Seaborn`
 
 [기초 학습 노트](LEARNING-NOTES.md) · [프로젝트 노트북](Project/해충_학습모델.ipynb) · [포스터 PDF](Project/해충_학습모델_포스터.pdf)
-
-## 노트북을 실행하면 보이는 것
-
-<img src="docs/demo/walkthrough.gif" width="700" alt="예시 데이터로 그린 해충별 이미지 수, 단계별 지표, 혼동 행렬">
-
-[노트북 실행 영상 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/Deep-Learning-Basics@1e2421235e41e8e8e75ae9e957b4af9c2a78f686/docs/demo/walkthrough.mp4) · 저장된 코드 셀을 실행해 나온 그래프 세 장입니다. 수치는 코드에 입력된 예시 값입니다.
 
 ## 자료 미리보기
 
